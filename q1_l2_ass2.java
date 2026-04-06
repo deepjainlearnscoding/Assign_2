@@ -1,4 +1,3 @@
-package level2;
 import java.util.Scanner;
 public class q1_l2_ass2 {
     public static void main(String[] args) {
